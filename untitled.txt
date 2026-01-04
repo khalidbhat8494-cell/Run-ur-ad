@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About | Run Your Ad</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo"><span class="logo-icon">▶</span> Run Your Ad</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="content">
+  <h2>About Us</h2>
+  <p>
+    Run Your Ad helps businesses advertise their products and services
+    at a very low cost. We believe every brand deserves visibility
+    without spending huge budgets.
+  </p>
+</section>
+
+<footer>
+  © 2026 Run Your Ad
+</footer>
+
+<a href="https://wa.me/918618041046?text=Hello%20Run%20Your%20Ad,%20I%20want%20to%20advertise%20my%20brand"
+class="whatsapp-float" target="_blank">💬</a>
+
+</body>
+</html>
